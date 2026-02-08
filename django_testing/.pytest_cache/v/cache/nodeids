@@ -1,0 +1,12 @@
+[
+  "tests/students/test_courses_api.py::test_create_course",
+  "tests/students/test_courses_api.py::test_delete_course",
+  "tests/students/test_courses_api.py::test_filter_courses_id",
+  "tests/students/test_courses_api.py::test_filter_courses_name",
+  "tests/students/test_courses_api.py::test_get_course",
+  "tests/students/test_courses_api.py::test_get_list_courses",
+  "tests/students/test_courses_api.py::test_student_create_validation[20-201]",
+  "tests/students/test_courses_api.py::test_student_create_validation[21-400]",
+  "tests/students/test_courses_api.py::test_student_create_validation[5-201]",
+  "tests/students/test_courses_api.py::test_update_course"
+]

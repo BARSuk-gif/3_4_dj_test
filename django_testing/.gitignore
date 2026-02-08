@@ -1,0 +1,5 @@
+.env
+tst_venv/
+*.pyc
+*.ini
+__pycache__/
